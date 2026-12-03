@@ -1,0 +1,9 @@
+[Unit]
+Description=Commit taski changes
+
+[Service]
+Type=oneshot
+ExecStart=%h/bin/jj-commit-nonempty -R %h/.local/share/taski -m "taski"
+Nice=19
+IOSchedulingClass=best-effort
+IOSchedulingPriority=7

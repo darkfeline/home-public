@@ -1,0 +1,14 @@
+[Unit]
+Description=taski local task manager
+Requires=taski.socket
+After=taski.socket
+
+[Service]
+Type=notify
+# Adjust path if installed outside $GOPATH/bin (e.g. %h/.local/bin/taski).
+ExecStart=%h/go/bin/taski serve
+Restart=on-failure
+RestartSec=2
+
+[Install]
+Also=taski.socket

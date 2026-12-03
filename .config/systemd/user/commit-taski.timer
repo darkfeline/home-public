@@ -1,0 +1,10 @@
+[Unit]
+Description=Commit taski changes timer
+
+[Timer]
+OnCalendar=*-*-* 05:20:20
+Persistent=true
+AccuracySec=1h
+
+[Install]
+WantedBy=timers.target
