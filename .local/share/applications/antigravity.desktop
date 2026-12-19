@@ -1,6 +1,6 @@
 [Desktop Entry]
 Name=Antigravity
-Exec=~/src/Antigravity-x64/antigravity
+Exec=~/src/Antigravity-x64/antigravity-app
 Terminal=false
 Type=Application
 Categories=Development;
