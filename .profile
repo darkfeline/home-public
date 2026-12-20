@@ -24,7 +24,3 @@ export GOPROXY=https://proxy.golang.org
 if [ -z "${SSH_AUTH_SOCK:-}" ] && [ -n "${XDG_RUNTIME_DIR:-}" ]; then
     export SSH_AUTH_SOCK=$XDG_RUNTIME_DIR/ssh-agent.socket
 fi
-
-if [ -f ~/.nix-profile/etc/profile.d/hm-session-vars.sh ]; then
-    . ~/.nix-profile/etc/profile.d/hm-session-vars.sh
-fi
