@@ -7,4 +7,3 @@ Categories=Development;
 StartupNotify=true
 StartupWMClass=Antigravity
 MimeType=x-scheme-handler/antigravity;
-Icon=~/share/antigravity.png
