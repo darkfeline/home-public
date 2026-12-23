@@ -1,10 +1,10 @@
 [Desktop Entry]
 Name=Antigravity
-Exec=~/.local/bin/Antigravity.AppImage
+Exec=Antigravity.AppImage %U
 Terminal=false
 Type=Application
 Categories=Development;
 StartupNotify=true
 StartupWMClass=Antigravity
 MimeType=x-scheme-handler/antigravity;
-Icon=~/share/antigravity-app.png
+Icon=antigravity-app
